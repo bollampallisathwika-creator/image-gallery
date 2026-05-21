@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Heading -->
+  <h1>Image Gallery</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+  </div>
+
+  <!-- Image Gallery -->
+  <div class="gallery">
+
+    <img src="https://picsum.photos/id/1015/400"
+         class="nature"
+         onclick="openLightbox(0)">
+
+    <img src="https://picsum.photos/id/1011/400"
+         class="city"
+         onclick="openLightbox(1)">
+
+    <img src="https://picsum.photos/id/1016/400"
+         class="nature"
+         onclick="openLightbox(2)">
+
+    <img src="https://picsum.photos/id/1020/400"
+         class="city"
+         onclick="openLightbox(3)">
+
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox">
+
+    <span class="close"
+          onclick="closeLightbox()">
+          &times;
+    </span>
+
+    <img id="lightbox-img">
+
+    <div class="controls">
+      <button onclick="changeSlide(-1)">
+        ❮ Prev
+      </button>
+
+      <button onclick="changeSlide(1)">
+        Next ❯
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Link JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
